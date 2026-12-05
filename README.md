@@ -39,7 +39,4 @@ A full-featured personal finance app for tracking income, expenses, savings goal
 3. Build and run on simulator or device
 
 ## Screenshots
-
-<img src="screenshots/Splash.png" width="150"> <img src="screenshots/Dashboard.png" width="150"> <img src="screenshots/Add%20Entry.png" width="150"> <img src="screenshots/Analytics.png" width="150">
-
-<img src="screenshots/Goals.png" width="150"> <img src="screenshots/Add%20Goal.png" width="150"> <img src="screenshots/Entries.png" width="150"> <img src="screenshots/Settings.png" width="150">
+![Monex app screens](monex-preview.png)
